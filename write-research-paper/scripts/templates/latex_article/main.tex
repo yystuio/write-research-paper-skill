@@ -1,0 +1,22 @@
+% 可选 LaTeX 模板：若需由 Markdown 转 LaTeX，推荐先导出 paper.md 后用 pandoc 配合 BibTeX 编译
+\documentclass[UTF8]{ctexart}
+\usepackage{geometry}
+\usepackage{hyperref}
+\geometry{a4paper, margin=2.5cm}
+
+\title{在此填写论文题目}
+\author{作者姓名}
+\date{\today}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+在此填写摘要。所有关键论断应能在工作区证据库中找到对应证据卡片。
+\end{abstract}
+
+\section{引言}
+在此粘贴或转换各节内容，引用使用 BibTeX 键（见工作区 output/references.bib）。
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
